@@ -1,0 +1,1 @@
+Birkeeper fue la herramienta propietaria en la que se inspiro Linus Torvalds para crear git
